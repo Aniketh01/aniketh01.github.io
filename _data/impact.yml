@@ -35,6 +35,8 @@
       icon: landmark
       items:
         - 'The <a href="https://www.aepd.es/prensa-y-comunicacion/notas-de-prensa/la-agencia-promueve-ante-las-autoridades-europeas-proteccion-estudie-ia">Spanish DPA (AEPD)</a> forwarded our findings to the <strong>EDPB</strong> for coordinated evaluation at the June 2026 plenary.'
+        - 'The <strong>European Commission</strong> confirmed in an October 2026 press briefing that it is investigating the alleged behaviors.'
+        - 'Cited in a U.S. class action against Grok (<a href="https://www.classaction.org/news/grok-lawsuit-alleges-chatbot-secretly-shares-user-conversations-with-google-meta-tiktok">Skaggs v. X.AI</a>) alleging the chatbot shares user conversations with Google, Meta, and TikTok.'
     - title: "Recognition"
       icon: award
       items:
