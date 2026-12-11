@@ -84,5 +84,12 @@ document.addEventListener('DOMContentLoaded', function() {
       });
     });
   });
+
+  // Deep link: /impact/#<topic id> opens that topic
+  const linked = document.querySelector('.topic-btn[data-topic="' + CSS.escape(location.hash.slice(1)) + '"]');
+  if (linked) {
+    linked.click();
+    document.querySelector('.topic-nav').scrollIntoView();
+  }
 });
 </script>

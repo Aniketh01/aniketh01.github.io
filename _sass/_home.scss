@@ -214,37 +214,96 @@
   // Featured publications
   // =====================
   .featured-publications {
-    font-size: 0.95em;
     margin-bottom: 1.5em;
 
     .publication {
-      margin-bottom: 0.15em;
+      padding: 0.85em 0;
+      border-bottom: 1px solid #eee;
+
+      &:first-child {
+        padding-top: 0.2em;
+      }
+
+      &:last-child {
+        border-bottom: none;
+      }
+    }
+
+    .pub-title {
       display: block;
+      font-weight: $bold-font-weight;
+      line-height: 1.35;
       color: $text-color;
-      padding: 0.3em 0.8em;
-      border-radius: 4px;
-      transition: background 0.2s;
+      transition: color 0.15s;
 
       &:hover {
+        color: $brand-color;
         text-decoration: none;
-        background: #f8f8f8;
+      }
+    }
+
+    .authors {
+      margin-top: 0.15em;
+      font-size: 0.88em;
+      line-height: 1.5;
+      color: $grey-color;
+
+      .me {
+        font-weight: 500;
+        color: $text-color;
       }
 
-      .fa-trophy {
-        color: #ffc000;
+      sup {
+        line-height: 0;
       }
+    }
 
-      .fa-award {
+    .co-first-note {
+      font-size: 0.9em;
+      white-space: nowrap;
+    }
+
+    .pub-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      gap: 0.2em 0.9em;
+      margin-top: 0.35em;
+      font-size: 0.8em;
+    }
+
+    .venue {
+      font-weight: 500;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: $grey-color-dark;
+      white-space: nowrap;
+    }
+
+    .award {
+      color: firebrick;
+
+      i {
+        margin-right: 0.15em;
+      }
+    }
+
+    .impact {
+      margin-top: 0.5em;
+      padding-left: 0.7em;
+      border-left: 3px solid firebrick;
+      font-size: 0.88em;
+      line-height: 1.5;
+      color: $text-color;
+
+      .impact-label {
+        margin-right: 0.2em;
+        font-weight: $bold-font-weight;
         color: firebrick;
       }
 
-      .authors {
-        font-weight: 300;
-      }
-
-      .co-first-note {
-        font-size: 0.8em;
-        color: $grey-color;
+      a {
+        white-space: nowrap;
       }
     }
   }

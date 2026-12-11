@@ -25,7 +25,7 @@
   title: "The Agent in the Middle: A Security and Privacy Analysis of Android AppFunctions"
   year: 2027
   authors:
-    - Tautvydas Jackevicius
+    - Tautvydas Jackevičius
     - Aniketh Girish
     - Vinuri Bandara
     - Guillermo Suarez-Tangil
@@ -55,7 +55,7 @@
     - Miguel Sanchez
     - Juan Manuel De Santa Olalla Gómez
     - Roi S. Serna
-    - Tautvydas Jackevicius
+    - Tautvydas Jackevičius
     - Jorge Garcia-Herrero
     - Aniketh Girish
     - Guillermo Suarez-Tangil
@@ -67,7 +67,8 @@
   highlight: true
   awards:
     - "Andreas Pfitzmann Best Student Paper Award, PETS 2027"
-    - "Spanish DPA (AEPD) forwarded findings to the EDPB for coordinated evaluation at the June 2026 plenary."
+  impact: "Prompted an AEPD referral to the EDPB and a European Commission inquiry; cited in a U.S. class action against Grok."
+  impact_topic: leakylm
   tags:
     - AI Privacy
     - Conversational AI
@@ -112,6 +113,7 @@
     - Tim Vlummens
     - Aniketh Girish
   venue: Proceedings of the 35th USENIX Security Symposium
+  venue_short: USENIX Security
   venue_tags:
     - USENIX
   venue_url: https://www.usenix.org/conferences/usenixsecurity26
@@ -120,7 +122,11 @@
   code: https://github.com/localmess/localhost-abuse
   highlight: true
   awards:
-    - "USENIX Security 2026 Distinguished Paper Award · USENIX Internet Defense Prize 2026 · CNIL-Inria Privacy Protection Prize 2026. Informed browser localhost protections (adopted by Chrome, Firefox; DuckDuckGo, uBlock Origin, AdGuard); accelerated W3C LNA standardization; prompted Android 17 localhost permission; triggered regulatory engagement (CNIL, UK CMA, EC, EDPB) and U.S. congressional inquiry; cited in class actions (U.S., Canada, Germany); our team testified before Spanish Congress investigation into Meta and referenced in public statements by Spain's Prime Minister."
+    - "Distinguished Paper Award, USENIX Security 2026"
+    - "USENIX Internet Defense Prize 2026"
+    - "CNIL-Inria Privacy Protection Prize 2026"
+  impact: "Informed localhost protections in Chrome, Firefox, and Android 17; prompted regulatory engagement in the EU and UK, a U.S. congressional inquiry, and class actions in three countries."
+  impact_topic: localhost
   tags:
     - Cross-Platform tracking
     - Privacy
@@ -211,8 +217,8 @@
   co_first_authors:
     - Aniketh Girish
     - Tianrui Hu
-  awards:
-    - Prompted Android 16's new local network permission. Presented at CNIL Privacy Research Day 2024.
+  impact: "Prompted Android 16's new local network permission; presented at CNIL Privacy Research Day 2024."
+  impact_topic: iot
   venue: Proceedings of the 23nd ACM Internet Measurement Conference (IMC)
   venue_tags:
     - IMC

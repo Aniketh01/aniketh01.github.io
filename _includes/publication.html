@@ -1,7 +1,7 @@
 {% capture anchor %}{% if pub.id %}{{ pub.id }}{% else %}{{ (pub.title | slugify) }}{% endif %}{% endcapture %}
 
 <div class="publication" data-pub='{{ pub | jsonify | escape }}'>
-  <h3 id="{{ anchor }}">{% for award in pub.awards %}<i class="fas fa-{% if award == "Best Paper Award" %}trophy{% else %}award{% endif %} award-icon" title="{{ award }}"></i> {% endfor %}{{ pub.title }}</h3>
+  <h3 id="{{ anchor }}">{% if pub.awards %}<i class="fas fa-{% if pub.awards contains "Best Paper Award" %}trophy{% else %}award{% endif %} award-icon" title="{{ pub.awards | join: ' · ' }}"></i> {% endif %}{{ pub.title }}</h3>
   <div class="authors">
     {% for author in pub.authors %}{% include person person=author %}{% if pub.co_first_authors contains author %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}
     {% endfor %}
@@ -35,8 +35,15 @@
 
   {% if pub.awards %}
     <div class="awards">
-      {% for award in pub.awards %}{{ award }}{% unless forloop.last %}, {% endunless %}
+      {% for award in pub.awards %}{{ award }}{% unless forloop.last %} &middot; {% endunless %}
       {% endfor %}
+    </div>
+  {% endif %}
+
+  {% if pub.impact %}
+    <div class="impact">
+      <span class="impact-label">Impact:</span> {{ pub.impact }}
+      {% if pub.impact_topic %}<a href="{{ '/impact/' | relative_url }}#{{ pub.impact_topic }}">Full impact&nbsp;&rarr;</a>{% endif %}
     </div>
   {% endif %}
 

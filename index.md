@@ -49,12 +49,16 @@ More details are enclosed in my [CV]({{ "/assets/Aniketh_CV.pdf" | relative_url 
 <div class="featured-publications">
   {% for pub in site.data.publications %}
     {% if pub.highlight %}
-      <a href="{{ pub.pdf }}" class="publication">
-        <strong>{{ pub.title }}</strong>
-        <span class="authors">{% for author in pub.authors %}{{ author }}{% if pub.co_first_authors contains author %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}</span>{% if pub.co_first_authors %} <span class="co-first-note"><sup>*</sup> Co-first authors</span>{% endif %}.
-        <i>{{ pub.venue }}, {{ pub.year }}</i>.
-        {% for award in pub.awards %}<br/><span class="award"><i class="fas fa-{% if award == "Best Paper Award" %}trophy{% else %}award{% endif %}" aria-hidden="true"></i> {{ award }}</span>{% endfor %}
-      </a>
+      {% capture pub_url %}{% if pub.pdf %}{{ pub.pdf }}{% elsif pub.link %}{{ pub.link }}{% else %}{{ "/publications/" | relative_url }}#{{ pub.id }}{% endif %}{% endcapture %}
+      <div class="publication">
+        <a href="{{ pub_url | strip }}" class="pub-title">{{ pub.title }}</a>
+        <div class="authors">{% for author in pub.authors %}<span{% if author == "Aniketh Girish" %} class="me"{% endif %}>{{ author }}</span>{% if pub.co_first_authors contains author %}<sup>*</sup>{% endif %}{% unless forloop.last %}, {% endunless %}{% endfor %}{% if pub.co_first_authors %} <span class="co-first-note">(<sup>*</sup>co-first)</span>{% endif %}</div>
+        <div class="pub-meta">
+          <span class="venue">{% if pub.venue_short %}{{ pub.venue_short }}{% else %}{{ pub.venue_tags | first }}{% endif %} {{ pub.year }}</span>
+          {% if pub.awards %}<span class="award"><i class="fas fa-award" aria-hidden="true"></i> {{ pub.awards | join: " &middot; " }}</span>{% endif %}
+        </div>
+        {% if pub.impact %}<div class="impact"><span class="impact-label">Impact:</span> {{ pub.impact }}{% if pub.impact_topic %} <a href="{{ "/impact/" | relative_url }}#{{ pub.impact_topic }}">Full impact&nbsp;&rarr;</a>{% endif %}</div>{% endif %}
+      </div>
     {% endif %}
   {% endfor %}
 </div>

@@ -183,6 +183,24 @@
       color: firebrick;
     }
 
+    .impact {
+      margin: 0.4em 0;
+      padding-left: 0.7em;
+      border-left: 3px solid firebrick;
+      font-size: 0.9em;
+      color: $text-color;
+
+      .impact-label {
+        margin-right: 0.3em;
+        font-weight: $bold-font-weight;
+        color: firebrick;
+      }
+
+      a {
+        white-space: nowrap;
+      }
+    }
+
     .tweet {
       &:hover {
         text-decoration: none;
