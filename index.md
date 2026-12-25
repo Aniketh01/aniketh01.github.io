@@ -18,6 +18,8 @@ My research uses empirical measurement to expose how consumer technologies colle
 
 During my Ph.D., I was a visiting researcher at Northeastern University's Cybersecurity and Privacy Institute with Prof. David Choffnes. Earlier, I held research positions at the Rochester Institute of Technology (USA), IIJ Innovation Institute (Japan), and Ben-Gurion University (Israel), and was a two-time Google Summer of Code contributor to KDE and GNU Wget.
 
+I am always open to collaborations on privacy or agentic AI research. Feel free to reach out.
+
 </div>
 
 <div class="me" markdown="1">
